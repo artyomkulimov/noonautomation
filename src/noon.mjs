@@ -14,7 +14,7 @@ export async function livePrices(skus, { keyFile = process.env.NOON_API_KEY_FILE
   const token = payload + '.' + sign('RSA-SHA256', Buffer.from(payload), private_key).toString('base64url');
 
   async function post(path, body, cookie) {
-    const headers = { 'Content-Type': 'application/json', 'User-Agent': 'ShelfPilot/0.1', 'X-Project': project_code };
+    const headers = { 'Content-Type': 'application/json', 'User-Agent': 'noonautomation/0.1', 'X-Project': project_code };
     if (cookie) headers.Cookie = cookie;
     const response = await send(gateway + path, {
       method: 'POST', headers, body: JSON.stringify(body), redirect: 'error', signal: AbortSignal.timeout(30000)

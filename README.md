@@ -1,4 +1,4 @@
-# ShelfPilot for Noon
+# noonautomation
 
 A seller operations toolkit for Noon UAE. Run a fictional shop from the terminal or Telegram, look up packing labels, and turn a list of SKUs and quantities into a packing list. A separate live command reads current UAE prices through the official Noon Partner API.
 
@@ -36,4 +36,4 @@ node src/cli.mjs live-prices "YOUR-FIRST-SKU" "YOUR-SECOND-SKU"
 
 The client signs a login request locally, keeps the resulting session cookie in memory, and reads prices in a single batch. The tests generate a temporary key and exercise this flow against a mock transport. [Noon credentials guide](https://noon-docs.noonpartners.dev/docs/authentication/getting-credentials) · [Pricing guide](https://noon-docs.noonpartners.dev/docs/pricing/guides/read-prices)
 
-ShelfPilot is an independent project. This public edition contains the runnable demo and pricing client.
+noonautomation is an independent project. This public edition contains the runnable demo and pricing client.

@@ -21,7 +21,7 @@ test('chat answers from the fictional shop', () => {
   assert.match(replyTo('/pack DEMO-PAD=1', catalog), /1 × DEMO-PAD/);
 });
 test('live reader signs a login and matches prices by SKU and country', async t => {
-  const dir = await mkdtemp(path.join(tmpdir(), 'shelfpilot-test-'));
+  const dir = await mkdtemp(path.join(tmpdir(), 'noonautomation-test-'));
   t.after(() => rm(dir, { recursive: true, force: true }));
   const keyFile = path.join(dir, 'key.json');
   const { publicKey, privateKey } = generateKeyPairSync('rsa', { modulusLength: 2048 });

@@ -11,7 +11,7 @@ try {
     case 'label': console.log(product(catalog, args[0]).label); break;
     case 'pack': console.table(packingList(catalog, args)); break;
     case 'demo':
-      console.log('ShelfPilot for Noon | fictional UAE shop');
+      console.log('noonautomation | fictional UAE shop');
       console.table(catalog);
       console.log('Draft packing list');
       console.table(packingList(catalog, ['DEMO-MUG=2', 'DEMO-PAD=3']));
