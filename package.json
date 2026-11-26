@@ -1,0 +1,9 @@
+{
+  "name": "shelfpilot-for-noon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A seller operations toolkit and offline shipment demo for Noon UAE",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node src/cli.mjs", "demo": "node src/cli.mjs demo", "test": "node --test" }
+}

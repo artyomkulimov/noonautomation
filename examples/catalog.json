@@ -1,0 +1,4 @@
+[
+  { "sku": "DEMO-MUG", "name": "Sample enamel mug", "price": 32, "label": "DEMO-MUG-LABEL", "availableToPack": 8 },
+  { "sku": "DEMO-PAD", "name": "Sample sketch pad", "price": 18, "label": "DEMO-PAD-LABEL", "availableToPack": 15 }
+]

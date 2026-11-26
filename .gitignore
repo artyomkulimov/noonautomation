@@ -1,0 +1,7 @@
+.env*
+node_modules/
+credentials/
+*.pem
+*.key
+partner-api.json
+.local/
